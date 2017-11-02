@@ -2,10 +2,14 @@
 Rdtools will provide a set of tools for quantifying the degradation of photovoltaic systems and modules. Our goal for Rdtools is to enable consistent and transparent degradation calculations. To this end consensus-building is an integral part of the development process. It is also important that we develop examples in parallel to the tools. We envision Rdtools providing a suite of tools useful both to advanced analysts developing their own analyses and out-of-the-box workflows shown in examples.
 
 # Collaboration and workflow
-Please develop in a separate branch or forked repository, even for small changes. If you’d like to merge your contributions into the master branch please observe these guidelines:
+Please develop in a separate branch or forked repository, even for small changes. When your changes are ready for consideration, please open a pull request into the `development` branch following these guidelines:
+
 1. Initiate a pull request and request review from at least one person outside your organization and one person from NREL. (If you are outside NREL, this can be a single reviewer). Reviews may not be necessary for minor bug fixes. Before the review stage, pull requests are also a great way to initiate discussion and coordinate help from other collaborators.
 2. If your contribution represents an additional capability, please consider including an example notebook in docs.
 3. Consistent with the goals of Rdtools, it may be useful to build consensus and help others on the team understand how your contributions fit into the analysis workflow.
+
+## Releases
+When the the developers determine that the `development` branch is ready to be considered for a release, a pull request should be opened to merge `development` into `master`. After review and testing, if the pull request is approved and merged, we will issue a release numbered according to [semantic versioning](http://semver.org/). The new version will also be uploaded to [PyPI](https://pypi.python.org/pypi).
 
 # General calculation flow and input/output standards
 Steps 2–5 correspond to a module within Rdtools, not all modules listed below are currently present in the master branch.
