@@ -6,7 +6,7 @@ Begin testing on the `development` branch once it is determined a release is app
 5. Run tests `tests/run_tests`
 6. Launch the example notebook (from within the virtual environment!) and test that it works as expected
 7. Now check the upper limits of the requirements. Change `setup.py` back to it's original form. (You could discard changes with git.)
-8. Making sure you are still in `test_env`, run `pip install -U -upgrade-strategy eager .` This will update any packages possible
+8. Making sure you are still in `test_env`, run `pip install -U --upgrade-strategy eager .` This will update any packages possible
 9. Run tests `tests/run_tests`
 10. Launch the example notebook (from within the virtual environment!) and test that it works as expected
 11. Repeat the above steps on both Mac and Windows platforms.
