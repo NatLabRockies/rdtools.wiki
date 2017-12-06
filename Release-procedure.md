@@ -9,6 +9,7 @@ Begin testing on the `development` branch once it is determined a release is app
 8. Making sure you are still in `test_env`, run `pip install -U -upgrade-strategy eager .` This will update any packages possible
 9. Run tests `tests/run_tests`
 10. Launch the example notebook (from within the virtual environment!) and test that it works as expected
+11. Repeat the above steps on both Mac and Windows platforms.
 
 If both sets of tests and notebook runs pass, open a pull request into master. Once the developers agree that the release is ready, author a release numbered according to [semantic versioning](http://semver.org/) on github.
 
