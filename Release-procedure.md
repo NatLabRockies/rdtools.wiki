@@ -8,3 +8,4 @@ Once it is determined that a release is appropriate, follow these steps:
 Then run the examples on the kernel associated with `notebook_test`.
 1. If the the examples work, the travis-ci builds are passing and no other concerns are identified, merge the PR, and tag a new version.
 1. Travis-ci should automatically deploy to pypi.
+1. Update read the docs `stable` to point to the commit associated with the new release (only for stable releases)
