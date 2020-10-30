@@ -7,7 +7,7 @@ Once it is determined that a release is appropriate, follow these steps:
 1. Create and activate a fresh virtual environment with the python version used for examples (in Oct. 2020 this is 3.7). From the rdtools directory run:
     * `pip install .`
     * `pip install -r requirements.txt`
-    * `pip install -r docs/notebook_requirements.txt`con   
+    * `pip install -r docs/notebook_requirements.txt`  
 1. Run all example notebooks with the kernel associated with the virtual environment. Check for differences in example notebooks. Notebooks should have been run in PRs to development. But if there are any changes that are expected at this stage, change notebook kernels back to the root kernel, save and commit.
 1. Open a PR to master, ensure checks pass and docs are in order
 1. Obtain an approving review for the PR.
