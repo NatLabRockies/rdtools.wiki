@@ -14,3 +14,4 @@ Once it is determined that a release is appropriate, follow these steps:
 1. Merge to master with a merge commit, do not squash.
 1. Tag a release on master
 1. github actions should automatically deploy to pypi
+1. update development from master
