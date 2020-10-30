@@ -13,5 +13,4 @@ Once it is determined that a release is appropriate, follow these steps:
 1. Obtain an approving review for the PR.
 1. Merge to master with a merge commit, do not squash.
 1. Tag a release on master
-1. Travis-ci should automatically deploy to pypi.
-1. Update read the docs `stable` to point to the commit associated with the new release (only for stable releases)
+1. github actions should automatically deploy to pypi
