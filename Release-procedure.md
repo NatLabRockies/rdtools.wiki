@@ -9,8 +9,6 @@ Once it is determined that a release is appropriate, follow these steps:
     * `pip install -r requirements.txt`
     * `pip install -r docs/notebook_requirements.txt`con   
 1. Run all example notebooks with the kernel associated with the virtual environment. Check for differences in example notebooks. Notebooks should have been run in PRs to development. But if there are any changes that are expected at this stage, change notebook kernels back to the root kernel, save and commit.
-
-Then run the examples on the kernel associated with `notebook_test`.
 1. Open a PR to master, ensure checks pass and docs are in order
 1. Obtain an approving review for the PR.
 1. Merge to master with a merge commit, do not squash.
